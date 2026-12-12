@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.ekiguistian.com"><img alt="Website: www.ekiguistian.com" src="https://img.shields.io/badge/Website-www.ekiguistian.com-14B8A6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://saweria.co/ekiguistian">Dukung Eki melalui Saweria</a>
+  <a href="https://saweria.co/ekiguistian">Traktir Saya Kopi</a>
 </p>
 
 ## Sedikit tentang saya
@@ -83,7 +83,7 @@ Penerapan AI untuk membantu otomasi, monitoring, dan analisis proses operasional
 
 ## Dukungan anda berarti bagi saya untuk mengembangkan dan menemukan lebih banyak inspirasi.
 
-[Dukung Eki melalui Saweria](https://saweria.co/ekiguistian)
+[Traktir Saya Kopi](https://saweria.co/ekiguistian)
 
 <a href="https://saweria.co/ekiguistian">
   <img src="./ekiguistian.png" alt="QR Saweria Eki Guistian" width="320" />
