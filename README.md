@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.ekiguistian.com"><img alt="Website: www.ekiguistian.com" src="https://img.shields.io/badge/Website-www.ekiguistian.com-14B8A6?style=flat-square&amp;logo=googlechrome&amp;logoColor=white" /></a>
-  <a href="https://app.midtrans.com/payment-links/b45ec2c9-80f7-4dd8-b2e9-e18d430d192e-7l5NTR4t">Traktir Eki Segelas Kopi</a>
+  <a href="https://saweria.co/ekiguistian">Dukung Eki melalui Saweria</a>
 </p>
 
 ## Sedikit tentang saya
@@ -83,8 +83,8 @@ Penerapan AI untuk membantu otomasi, monitoring, dan analisis proses operasional
 
 ## Dukungan anda berarti bagi saya untuk mengembangkan dan menemukan lebih banyak inspirasi.
 
-[Traktir Eki Segelas Kopi](https://app.midtrans.com/payment-links/b45ec2c9-80f7-4dd8-b2e9-e18d430d192e-7l5NTR4t)
+[Dukung Eki melalui Saweria](https://saweria.co/ekiguistian)
 
-<a href="https://app.midtrans.com/payment-links/b45ec2c9-80f7-4dd8-b2e9-e18d430d192e-7l5NTR4t">
-  <img src="./G025119549_Payment_Link_b45ec2c9-80f7-4dd8-b2e9-e18d430d192e-7l5NTR4t.png" alt="QR Traktir Eki Segelas Kopi" width="320" />
+<a href="https://saweria.co/ekiguistian">
+  <img src="./ekiguistian.png" alt="QR Saweria Eki Guistian" width="320" />
 </a>
